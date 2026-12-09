@@ -48,3 +48,10 @@ So far the testing program will not work due to syntax errors, I will attempt to
 Throughout this commit, I began implementing the assign_employees_to_workstations function that should assign all employees to their respective workstation. I also added on the test programs
 within the Project2 file for easier testing. There are some warnings and syntax errors within my code I still need to fix. Now I will continue reviewing my code and see how I can finish
 assign_employees_to_workstation.
+
+\# Dec 9 12:42pm
+
+I took a small break though this commit. I implemented the is_member function (similar to the one in the notes) to test if there is a specific workstation given in Workstations. First the
+assign_employees_to_workstations() function gets the Employees list, Workstations list and uses a list of Assignments for the workers to do. Then the function uses the is_member function 
+and uses the employee's shift to test if their workstation is idle, if they should avoid a workstation, or avoid their shift. Finally, the function recursively recalls itself until all employees
+are assigned to a Workstation. There is a few warnings and syntax errors, so I will try to fix those.
