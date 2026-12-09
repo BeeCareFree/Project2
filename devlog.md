@@ -36,3 +36,9 @@ rest of the project.
 
 Start of session 2. The goal of this session to get the main portion of the backend done and begin seeing results when applying the input. I hope to figure out how the programming errors the
 project will face and change any errors I see. First I will create some predicate helpers to make better sense of what the program is trying to do.
+
+\# Dec 9 10:02am
+
+For this commit I first implemented the test_employee_size predicate that will test the employee size. Then I reviewed the program to see what I need to add next. The next predicate I need to
+implement is one that assigns employees to their workstations. In the next commit I will make the assign_employees_to_workstation function that assigns employees to their respective workstations. 
+So far the testing program will not work due to syntax errors, I will attempt to fix them.
