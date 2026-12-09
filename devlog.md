@@ -42,3 +42,9 @@ project will face and change any errors I see. First I will create some predicat
 For this commit I first implemented the test_employee_size predicate that will test the employee size. Then I reviewed the program to see what I need to add next. The next predicate I need to
 implement is one that assigns employees to their workstations. In the next commit I will make the assign_employees_to_workstation function that assigns employees to their respective workstations. 
 So far the testing program will not work due to syntax errors, I will attempt to fix them.
+
+\# Dec 9 11:19am
+
+Throughout this commit, I began implementing the assign_employees_to_workstations function that should assign all employees to their respective workstation. I also added on the test programs
+within the Project2 file for easier testing. There are some warnings and syntax errors within my code I still need to fix. Now I will continue reviewing my code and see how I can finish
+assign_employees_to_workstation.

@@ -12,39 +12,28 @@ plan(plan(Morning, Evening, Night)) :-
 	% create_schedule(evening),
 	% create_schedule(night).
 
-
-% workstation(W, MinE, MinE)
-
 workstation_idle(_,_) :- fail.
-workstation_idle(W, S)
+avoid_workstation(_,_) :- fail.
+avoid_shift(_,_) :- fail.
 
 shift(morning)
 shift(evening)
 shift(night)
 
 % Assigns all employees to their workstations.
-assign_employees_to_workstations(Employees, Workstations) :-
+assign_employees_to_workstations([], _).
+assign_employees_to_workstations([E|RemainingE], Workstations) :-
+	shift(S),
+	workstation_idle(W, S), % Workstation will not be used.
 	avoid_workstation(E, W), % No workstations worked on employees that should avoid it.
-	avoid_shift(E, S). % No avoided shifts are scheduled
-	
+	avoid_shift(E, S), % No avoided shifts are scheduled
+	assign_employees_to_workstations(RemainingE, Workstations).
 
 % Tests to see if employee size is greater than Min and less than Max.
 test_employee_size(Num_E, Min, Max) :-
 	Num_E >= Min, % No workstation should be worked by fewer employees than the minimum
 	Num_E =< Max, % No workstation should be worked by more employees than the minimum
 	
-% avoid_workstation(_,_) :- fail.
-avoid_workstation(E, W) :- 
-	open_workstation(E, W),
-	!,
-	fail.
-
-% avoid_shift(_,_) :- fail.
-avoid_shift(E, S) :-
-	open_shift(E, S),
-	!,
-	fail.
-
 % schedule(W, Employees)
 
 % Creates a work schedule for a morning, evening, or night shift.
