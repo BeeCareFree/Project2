@@ -25,9 +25,14 @@ Finally, I fixed some issues I have with the rest of code, including wrong predi
 and if I can connect it to the plan function.
 
 
-\# Dec 7 12:15am
+\# Dec 7 12:15pm
 
 Throughout this commit, I began creating the create_schedule, then I realized I do not believe I have fully created the resources I can use for create schedule. I figure that I should call
 create_schedule from the plan predicate when I am ready to create the schedule. I am unsure I can fully implement the create_schedule predicate with what I have. This will be the last commit
 for this short session. I believe that I got a good starting point this session, and my goal for the next session is to finish the create_schedule session and get close to finishing the 
 rest of the project.
+
+\# Dec 9 8:40am
+
+Start of session 2. The goal of this session to get the main portion of the backend done and begin seeing results when applying the input. I hope to figure out how the programming errors the
+project will face and change any errors I see. First I will create some predicate helpers to make better sense of what the program is trying to do.
