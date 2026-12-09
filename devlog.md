@@ -55,3 +55,20 @@ I took a small break though this commit. I implemented the is_member function (s
 assign_employees_to_workstations() function gets the Employees list, Workstations list and uses a list of Assignments for the workers to do. Then the function uses the is_member function 
 and uses the employee's shift to test if their workstation is idle, if they should avoid a workstation, or avoid their shift. Finally, the function recursively recalls itself until all employees
 are assigned to a Workstation. There is a few warnings and syntax errors, so I will try to fix those.
+
+\# Dec 9 1:47pm
+
+I fixed some of the syntax errors and warnings in the program. I added periods after the shift/1 facts, fixed some errors using wrong punctuation, fixed the is_member/2 function, and fixed the
+static procedure warnings by removing :- fails. Now I will begin making the function that creates the schedule and see if I can fix additional errors on the way.
+
+\# Dec 9 2:40pm
+
+I have began implementing the predicate that creates the employees schedules. There is a lot of errors and warning left to fix before the program works properly. The create_schedule predicate
+will go through the workstations, the shift the employee is working, the employees schedule and the list of assignments. First findall gets all the employees assigned a workstation. Then, I 
+moved the length and test_employe_size to create_schedule since it gets the number of assigned employees, and then create_schedule recursively calls itself and with the remaining employees with
+the shift, remaining workstations, remaining schedules and all the assignments.
+
+I will be ending the session here, I have gotten a decent ways through the program and I believe I have applied all the main predicate helpers. Now I need to fix the bugs and warnings to see if my
+program works. I did not fully meet my goal of getting my code to have no warnings. However, it is getting closer to working. Next session I want to fully finish my program and get it working with
+all 5 inputs.
+
