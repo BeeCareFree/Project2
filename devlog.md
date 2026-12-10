@@ -72,3 +72,12 @@ I will be ending the session here, I have gotten a decent ways through the progr
 program works. I did not fully meet my goal of getting my code to have no warnings. However, it is getting closer to working. Next session I want to fully finish my program and get it working with
 all 5 inputs.
 
+\# Dec 9 5:06pm
+
+Start session 3. During this session I am going to try to finish the webapp backend. First I am going to try to fix some bugs and remove some warnings.
+
+\# Dec 9 5:57pm
+
+I have fixed multiple issues with my program like incorrect punctuation used, punctuation that was suppossed to be there, and improperly named values. There are a couple more warnings I will try 
+to fix during the next commit. I also decided to implement the rest of create_schedule by replacing Workstation with a list of remaining workstations and replacing schedule with a list of remaining schedules.
+Now I will attempt to remove the remaining warnings and see if the program works correctly.
