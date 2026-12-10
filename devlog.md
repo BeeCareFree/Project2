@@ -81,3 +81,10 @@ Start session 3. During this session I am going to try to finish the webapp back
 I have fixed multiple issues with my program like incorrect punctuation used, punctuation that was suppossed to be there, and improperly named values. There are a couple more warnings I will try 
 to fix during the next commit. I also decided to implement the rest of create_schedule by replacing Workstation with a list of remaining workstations and replacing schedule with a list of remaining schedules.
 Now I will attempt to remove the remaining warnings and see if the program works correctly.
+
+\# Dec 9 6:28pm
+
+Throughout this commit I fixed the last line of night were I said Night instead of Evening, the second findall function in plan to properly put all workstations into the list, I fixed is_member in
+assign_employees_to_workstations to test the workstations in Workstations List and fixed a misspelled value in create_schedule. This will be the end of session 3 and my final commit. I managed to remove
+all the warnings signs. However, the test programs are not providing any output. Unforunately I have ran out of time so I am ending the project here. I did not achieve my goal of finishing the program.
+However, I managed to remove all warnings and got the program to work.
